@@ -1,0 +1,17 @@
+{
+  "name": "Noah’s Happy Adventure",
+  "short_name": "Noah’s Adventure",
+  "description": "A little world full of fun, learning and adventure.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#fff0a8",
+  "theme_color": "#fff0a8",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
